@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master DSA with Java & C++ - Certificate | Sahil Pasha .F</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .certificate-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 20px 50px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.1));
+            backdrop-filter: blur(20px);
+        }
+        
+        .certificate-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .certificate-badge {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 3rem;
+            color: white;
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .certificate-title {
+            font-size: 3rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .certificate-provider {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .certificate-date {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 2rem;
+        }
+        
+        .certificate-details {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem auto;
+            max-width: 800px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(20px);
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .detail-item {
+            text-align: left;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05), rgba(240, 147, 251, 0.05));
+            border-radius: 15px;
+            border: 1px solid rgba(102, 126, 234, 0.1);
+        }
+        
+        .detail-item h4 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .detail-item ul {
+            list-style: none;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        .detail-item li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .detail-item li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        
+        .certificate-description {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .certificate-actions {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .back-btn {
+            background: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+        
+        .back-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .certificate-image {
+            margin: 3rem auto;
+            max-width: 600px;
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+        }
+        
+        .certificate-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="background-animation"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">SP.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#certifications" class="nav-link">Certificates</a></li>
+                <li><a href="index.html#education" class="nav-link">Education</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="certificate-hero">
+        <div class="certificate-content">
+            <div class="certificate-badge">
+                <i class="fas fa-code"></i>
+            </div>
+            <h1 class="certificate-title">Master DSA with Java & C++</h1>
+            <p class="certificate-provider">W3Grads Certificate Program</p>
+            <p class="certificate-date">June 2025 - July 2025</p>
+        </div>
+    </section>
+
+    <section class="certificate-details">
+        <div class="container">
+            <div class="details-grid">
+                <div class="detail-item">
+                    <h4><i class="fas fa-book"></i> Core DSA Concepts</h4>
+                    <ul>
+                        <li>Arrays and Dynamic Arrays</li>
+                        <li>Linked Lists (Singly, Doubly, Circular)</li>
+                        <li>Stacks and Queues</li>
+                        <li>Trees (Binary, BST, AVL)</li>
+                        <li>Heaps and Priority Queues</li>
+                        <li>Graphs and Graph Algorithms</li>
+                    </ul>
+                </div>
+                
+                <div class="detail-item">
+                    <h4><i class="fas fa-cogs"></i> Algorithms Covered</h4>
+                    <ul>
+                        <li>Sorting Algorithms (Quick, Merge, Heap)</li>
+                        <li>Searching Algorithms (Binary, Interpolation)</li>
+                        <li>Recursion and Backtracking</li>
+                        <li>Dynamic Programming</li>
+                        <li>Greedy Algorithms</li>
+                        <li>Time and Space Complexity Analysis</li>
+                    </ul>
+                </div>
+                
+                <div class="detail-item">
+                    <h4><i class="fas fa-laptop-code"></i> Programming Focus</h4>
+                    <ul>
+                        <li>Java Collections Framework</li>
+                        <li>C++ STL (Standard Template Library)</li>
+                        <li>Object-Oriented Programming</li>
+                        <li>Memory Management</li>
+                        <li>Template Programming (C++)</li>
+                        <li>Exception Handling</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="certificate-description">
+                <p>This intensive summer training program focused on mastering Data Structures and Algorithms in both Java and C++. The course combined theoretical knowledge with hands-on implementation, preparing for technical interviews and real-world problem-solving.</p>
+            </div>
+            
+            <div class="certificate-image">
+                <img src="https://via.placeholder.com/600x400/667eea/ffffff?text=DSA+Certificate" alt="Master DSA Certificate">
+            </div>
+            
+            <div class="certificate-actions">
+                <a href="https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0135015511562403847605/1-c57f9a8e-5d84-40f5-9d70-1e75127c95c0.pdf" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-external-link-alt"></i> View Certificate
+                </a>
+                <a href="index.html#certifications" class="btn back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sahil Pasha .F. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://linkedin.com/in/Sahil-Pasha-F" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/SahilPashaF" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:sahilpashafs0077@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
